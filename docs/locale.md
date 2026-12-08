@@ -83,7 +83,8 @@ assert converter.convert("软件") == "軟體"
 Reuse a Chinese `Converter` or a Russian `Analyzer` across calls. They load
 their native dictionary at construction. `jalali.parse` raises `ValueError`
 for invalid dates and returns a Python `date` for use in models and storage.
-In an Excel model, apply the text functions with Pydantic's
+In a [Papilio Tabular](https://github.com/amupouya/papilio-tabular) Excel
+model, apply the text functions with Pydantic's
 `AfterValidator` on text fields and call `jalali.parse` in a field validator
 for a Jalali date column.
 

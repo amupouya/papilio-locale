@@ -127,7 +127,7 @@ def test_excel_applies_locale_tools_at_field_boundaries() -> None:
     pytest.importorskip("xlsxwriter")
     pytest.importorskip("pydantic")
     from openpyxl import Workbook
-    from papilio_tools import excel
+    from papilio_tabular import excel
     from pydantic import AfterValidator, BaseModel, field_validator
 
     from papilio_locale import fa

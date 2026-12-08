@@ -50,7 +50,7 @@ zh = ["OpenCC>=1.4.2,<2"]
 [dependency-groups]
 test = ["packaging>=25,<27", "pytest>=9,<10"]
 build = ["build>=1.2,<2", "twine>=6,<8"]
-interop = ["papilio-tools[excel]>=0.1.1,<0.2"]
+interop = ["papilio-tabular[excel]>=0.1.0,<0.2"]
 dev = [
     { include-group = "test" },
     { include-group = "build" },
