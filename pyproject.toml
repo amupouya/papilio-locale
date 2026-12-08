@@ -1,0 +1,81 @@
+[build-system]
+requires = ["hatchling>=1.32,<2"]
+build-backend = "hatchling.build"
+
+[project]
+name = "papilio-locale"
+version = "0.1.0"
+description = "Typed locale formatting, languages, and calendars for Python"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["Babel>=2.19,<3", "tzdata>=2025.1"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/amupouya/papilio-locale"
+Documentation = "https://github.com/amupouya/papilio-locale/tree/main/docs"
+Issues = "https://github.com/amupouya/papilio-locale/issues"
+Releases = "https://github.com/amupouya/papilio-locale/releases"
+
+[project.optional-dependencies]
+all = ["papilio-locale[ar,calendars,dates,de,en,es,fa,fr,hi,ja,pt,ru,tr,zh]"]
+ar = ["PyArabic>=0.6.15,<0.7"]
+calendar-chinese = ["lunardate>=0.3.1,<0.4"]
+calendar-civil = ["convertdate>=2.5.1,<3"]
+calendar-hijri = ["hijridate>=2.6,<3"]
+calendar-japanese = ["japanera>=2.1.3,<3"]
+calendars = ["papilio-locale[fa,calendar-chinese,calendar-civil,calendar-hijri,calendar-japanese]"]
+dates = ["dateparser>=1.5.1,<2", "python-dateutil>=2.9,<5"]
+de = ["num2words>=0.5.14,<0.6"]
+en = ["inflect>=7.6,<8"]
+es = ["num2words>=0.5.14,<0.6"]
+fa = ["persiantools>=6.3,<7"]
+fr = ["num2words>=0.5.14,<0.6"]
+hi = ["indic-numtowords>=1.1,<2"]
+ja = ["jaconv>=0.5,<0.6"]
+pt = ["num2words>=0.5.14,<0.6"]
+ru = ["pymorphy3>=2.0.6,<3"]
+tr = ["num2words>=0.5.14,<0.6"]
+zh = ["OpenCC>=1.4.2,<2"]
+
+[dependency-groups]
+test = ["packaging>=25,<27", "pytest>=9,<10"]
+build = ["build>=1.2,<2", "twine>=6,<8"]
+interop = ["papilio-tools[excel]>=0.1.1,<0.2"]
+dev = [
+    { include-group = "test" },
+    { include-group = "build" },
+    { include-group = "interop" },
+    "pyright>=1.1.390,<2",
+    "ruff>=0.15,<1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["papilio_locale"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["assets", "docs", "tests", "scripts", "papilio_locale", "pyproject.toml", "LICENSE", "CHANGELOG.md", "CONTRIBUTING.md", "README.md", "README.fa.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pyright]
+include = ["papilio_locale", "tests"]
+pythonVersion = "3.11"
+typeCheckingMode = "strict"
