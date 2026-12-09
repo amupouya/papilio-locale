@@ -4,14 +4,21 @@
     <img src="https://raw.githubusercontent.com/amupouya/papilio-locale/main/assets/logo-light.webp" width="540" alt="Papilio Locale">
   </picture>
   <h1>Papilio Locale</h1>
-  <p>Typed formatting, languages, dates, and calendars for Python.</p>
+  <p>Typed localization, date parsing, and calendar tools for modular Python applications.</p>
   <p>
+    <a href="https://github.com/amupouya/papilio-locale/blob/main/CHANGELOG.md"><img alt="Repository version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-087D4F"></a>
     <a href="https://pypi.org/project/papilio-locale/"><img alt="Published version on PyPI" src="https://img.shields.io/pypi/v/papilio-locale?color=087D4F"></a>
-    <a href="https://github.com/amupouya/papilio-locale/actions/workflows/ci.yml"><img alt="CI on main" src="https://github.com/amupouya/papilio-locale/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push"></a>
-    <a href="https://github.com/amupouya/papilio-locale/blob/main/docs/README.md"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
-    <a href="https://github.com/amupouya/papilio-locale/blob/main/LICENSE"><img alt="MIT" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
+    <a href="https://github.com/amupouya/papilio-locale/actions/workflows/ci.yml"><img alt="CI status on main" src="https://github.com/amupouya/papilio-locale/actions/workflows/ci.yml/badge.svg?branch=main&amp;event=push"></a>
+    <a href="https://t.me/papilio_framework"><img alt="Papilio Telegram channel" src="https://img.shields.io/badge/Telegram-Papilio-26A5E4?logo=telegram&amp;logoColor=white"></a>
+    <a href="https://pypi.org/project/papilio-locale/"><img alt="Python 3.11–3.14" src="https://img.shields.io/badge/Python-3.11%E2%80%933.14-3776AB?logo=python&amp;logoColor=white"></a>
+    <a href="https://github.com/amupouya/papilio-locale/blob/main/LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-7C3AED"></a>
   </p>
-  <p><a href="https://github.com/amupouya/papilio-locale/blob/main/docs/README.md">Documentation</a> · <a href="https://github.com/amupouya/papilio-locale/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/amupouya/papilio-locale/blob/main/README.fa.md">فارسی</a></p>
+  <p>
+    <a href="https://github.com/amupouya/papilio-locale/blob/main/docs/README.md">Documentation</a> ·
+    <a href="https://github.com/amupouya/papilio-locale/releases">Releases</a> ·
+    <a href="https://github.com/amupouya/papilio-locale/blob/main/CHANGELOG.md">Changelog</a> ·
+    <a href="https://github.com/amupouya/papilio-locale/blob/main/README.fa.md">فارسی</a>
+  </p>
 </div>
 
 Format values for the reader, parse dates in a known language, and convert
